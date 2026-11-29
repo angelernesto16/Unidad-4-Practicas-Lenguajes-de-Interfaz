@@ -10,7 +10,7 @@
 
 ## Índice de Prácticas
 
-1. [Posicionamiento del cursor y cambio de colores en consola](./practica1.asm)
-2. [Programación híbrida ensamblador](./practica2.asm)
-3. [Programación híbrida en C](./practica3.c)
-4. [Consulta de unidades de almacenamiento y detección de una nueva unidad](./practica4.asm)
+1. [Posicionamiento del cursor y cambio de colores en consola](./Practica-1.asm)
+2. [Programación híbrida ensamblador](./AddTwo.asm)
+3. [Programación híbrida en C](./Practica 2.c.asm)
+4. [Consulta de unidades de almacenamiento y detección de una nueva unidad](./Practica-3.asm)
